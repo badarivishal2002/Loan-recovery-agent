@@ -1,0 +1,9 @@
+name,phone,email,amountDue,daysOverdue,preferredChannel,riskScore,language
+John Doe,+1234567890,john.doe@example.com,1500,45,WHATSAPP,3,en
+Jane Smith,+1987654321,jane.smith@example.com,2500,60,EMAIL,4,en
+Mike Johnson,+1122334455,mike.johnson@example.com,3000,30,SMS,2,en
+Sarah Williams,+1555666777,sarah.williams@example.com,1200,90,WHATSAPP,5,en
+David Brown,+1444555666,david.brown@example.com,5000,120,EMAIL,5,en
+Emily Davis,+1777888999,emily.davis@example.com,800,25,WHATSAPP,2,en
+Robert Miller,+1666777888,robert.miller@example.com,3500,75,SMS,4,en
+Lisa Anderson,+1888999000,lisa.anderson@example.com,2000,50,WHATSAPP,3,en
